@@ -1,15 +1,15 @@
 {
-  "disabled_books_declared": 356,
+  "disabled_books_declared": 362,
   "errors": [],
   "failed_books_declared": 197,
   "integrity_status": "passed",
   "legacy_metadata_policy": "Unavailable legacy fields are blank and labeled legacy; no backfill.",
   "rows_written": {
-    "native_l2_execution_curves.csv": 2658,
-    "native_l2_threshold_depth.csv": 1772
+    "native_l2_execution_curves.csv": 2688,
+    "native_l2_threshold_depth.csv": 1792
   },
-  "snapshots_discovered": 128,
+  "snapshots_discovered": 129,
   "source_type": "native_l2",
-  "successful_books_declared": 443,
+  "successful_books_declared": 448,
   "usd_conversion_assumption": "1 stablecoin token = 1 USD; no FX conversion"
 }
