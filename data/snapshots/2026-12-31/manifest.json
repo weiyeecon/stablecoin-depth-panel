@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "collected_utc": "2026-12-31T13:38:20+00:00",
+  "keyed": true,
+  "runs": [
+    {
+      "script": "puller_layer2.py",
+      "returncode": 0,
+      "seconds": 471.0
+    },
+    {
+      "script": "puller_layer1.py",
+      "returncode": 0,
+      "seconds": 103.2
+    }
+  ],
+  "files": {
+    "cg_fiat_pairs_depth.csv": {
+      "sha256": "e7d519aa59e7ca477a8382f13955e0082a1669e3b49b1d8ef4b03731b54490cd",
+      "bytes": 15113,
+      "rows": 102
+    },
+    "cg_markets.csv": {
+      "sha256": "9c082ac0a1954723d60d013f7cb4560ac8c9417e9093730d3c713e44a0957af3",
+      "bytes": 4751,
+      "rows": 42
+    },
+    "cg_tickers_depth.csv": {
+      "sha256": "b42f0681aa6f3bc0e76282d8e8e1fb73f256834c2d529ac0d863036598c54d87",
+      "bytes": 61200,
+      "rows": 337
+    },
+    "coingecko_fiat_raw.jsonl": {
+      "sha256": "d47f6dad08c8a7d86a453bda25908c6fdd4da6e8611153eecb4cbba009e78bb4",
+      "bytes": 16364972,
+      "rows": 195
+    },
+    "coingecko_token_raw.jsonl": {
+      "sha256": "463fa90ac0107369952ef5175e70f3c516832a60aa0b93a5c45fd29e22fb98b2",
+      "bytes": 579770,
+      "rows": 45
+    }
+  },
+  "code_sha256": {
+    "collect_snapshot.py": "1c5acce34a8136a6853a42afaf1c14211079f05ba1514697a6e6403380f2a2a0",
+    "build_panel.py": "42a7e6f5c22e6fe8f007484235dd8edf020c17cabd51d4eaa57882dc45cb5389",
+    "puller_layer1.py": "43e9cbc5d14c884bb4751ba64efa86553d02ea23a47a037b7f024e66b400484a",
+    "puller_layer2.py": "c29309531f9598fe9323989a26e5305a993ecd55aa62f4d18648199846fa0bbf",
+    "corridors.csv": "1906fddefe8c7ee3e15982bd20be1df3d980568e696aab4f3c14ca6563f2c818",
+    "venue_registry.csv": "e73d02dd6d24b1f7eca52183f4e20148bfba4aef9e04850015a84130c26e7d9d"
+  }
+}
