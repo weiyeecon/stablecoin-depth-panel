@@ -1,0 +1,192 @@
+{
+  "attempts": [
+    {
+      "collected_utc": "2027-01-01T13:57:07.630812+00:00",
+      "corridor": "TRY",
+      "note": "Disabled after HTTP451 access restriction; missing historical Binance books remain missing",
+      "pair": "USDTTRY",
+      "status": "disabled",
+      "venue": "binance"
+    },
+    {
+      "collected_utc": "2027-01-01T13:57:07.630898+00:00",
+      "corridor": "BRL",
+      "note": "Disabled after HTTP451 access restriction; missing historical Binance books remain missing",
+      "pair": "USDTBRL",
+      "status": "disabled",
+      "venue": "binance"
+    },
+    {
+      "collected_utc": "2027-01-01T13:57:07.630964+00:00",
+      "corridor": "IDR",
+      "note": "Disabled after HTTP451; native symbol was never verified; not treated as an observed market",
+      "pair": "USDTIDR",
+      "status": "disabled",
+      "venue": "binance"
+    },
+    {
+      "ask_levels": 100,
+      "bid_levels": 100,
+      "collected_utc": "2027-01-01T13:57:07.631023+00:00",
+      "corridor": "TRY",
+      "exchange_timestamp_utc": "2027-01-01T13:57:07.866000+00:00",
+      "http_status": 200,
+      "note": "Independent TRY venue; new forward snapshots only; not a Binance backfill",
+      "pair": "USDTTRY",
+      "raw_file": "btcturk_usdttry_raw.json",
+      "raw_sha256": "09bdc77729d546365b57e9dd0a711af59e8528cf9a709f7101c993b9a7ec60a5",
+      "received_utc": "2027-01-01T13:57:07.944366+00:00",
+      "source_params": {
+        "limit": 100,
+        "pairSymbol": "USDTTRY"
+      },
+      "source_url": "https://api.btcturk.com/api/v2/orderbook",
+      "status": "success",
+      "venue": "btcturk"
+    },
+    {
+      "collected_utc": "2027-01-01T13:57:07.945394+00:00",
+      "corridor": "BRL",
+      "note": "Paused after repeated HTTP 403; preserve the Mercado Bitcoin series and its gaps",
+      "pair": "USDT-BRL",
+      "status": "disabled",
+      "venue": "mercadobitcoin"
+    },
+    {
+      "ask_levels": 100,
+      "bid_levels": 86,
+      "collected_utc": "2027-01-01T13:57:07.945466+00:00",
+      "corridor": "BRL",
+      "exchange_timestamp_utc": "2027-01-01T13:57:07.933000+00:00",
+      "http_status": 200,
+      "note": "Independent BRL venue; forward snapshots only",
+      "pair": "usdtbrl",
+      "raw_file": "foxbit_usdtbrl_raw.json",
+      "raw_sha256": "92a4fee973f042c41934ca4629ab9cfa8818ead8ddf78d77202ee4985378e4f1",
+      "received_utc": "2027-01-01T13:57:08.302787+00:00",
+      "source_params": {
+        "depth": 100
+      },
+      "source_url": "https://api.foxbit.com.br/rest/v3/markets/usdtbrl/orderbook",
+      "status": "success",
+      "venue": "foxbit"
+    },
+    {
+      "ask_levels": 150,
+      "bid_levels": 150,
+      "collected_utc": "2027-01-01T13:57:08.303535+00:00",
+      "corridor": "IDR",
+      "exchange_timestamp_utc": null,
+      "http_status": 200,
+      "note": "Independent IDR venue; new forward snapshots only; not a Binance backfill",
+      "pair": "usdtidr",
+      "raw_file": "indodax_usdtidr_raw.json",
+      "raw_sha256": "1e1808f9829048225b1c122d975c3b3127747ab0bb02cdc2240b81a3f139d1c6",
+      "received_utc": "2027-01-01T13:57:09.422563+00:00",
+      "source_params": {},
+      "source_url": "https://indodax.com/api/depth/usdtidr",
+      "status": "success",
+      "venue": "indodax"
+    },
+    {
+      "ask_levels": 134,
+      "bid_levels": 231,
+      "collected_utc": "2027-01-01T13:57:09.423542+00:00",
+      "corridor": "ZAR",
+      "exchange_timestamp_utc": null,
+      "http_status": 200,
+      "note": "Existing native ZAR series retained",
+      "pair": "USDTZAR",
+      "raw_file": "valr_usdtzar_raw.json",
+      "raw_sha256": "7967fb8c696488064583414e481f725d51ea92c4a1a98c94cfdd25cb4ea0c01c",
+      "received_utc": "2027-01-01T13:57:09.699951+00:00",
+      "source_params": {},
+      "source_url": "https://api.valr.com/v1/public/USDTZAR/orderbook/full",
+      "status": "success",
+      "venue": "valr"
+    },
+    {
+      "ask_levels": 421,
+      "bid_levels": 393,
+      "collected_utc": "2027-01-01T13:57:09.702572+00:00",
+      "corridor": "THB",
+      "exchange_timestamp_utc": null,
+      "http_status": 200,
+      "note": "Existing native THB series retained; v3 sizes are base units",
+      "pair": "usdt_thb",
+      "raw_file": "bitkub_usdt_thb_raw.json",
+      "raw_sha256": "8addb966b24d7f075b4d52e9da8618527f021083ac9c93c74334af52375fb666",
+      "received_utc": "2027-01-01T13:57:10.953878+00:00",
+      "source_params": {
+        "lmt": 1000,
+        "sym": "usdt_thb"
+      },
+      "source_url": "https://api.bitkub.com/api/v3/market/depth",
+      "status": "success",
+      "venue": "bitkub"
+    },
+    {
+      "collected_utc": "2027-01-01T13:57:10.956356+00:00",
+      "corridor": "BRL",
+      "note": "Documented independent alternative BRL market; optional",
+      "pair": "usdt_brl",
+      "status": "disabled",
+      "venue": "bitso"
+    },
+    {
+      "collected_utc": "2027-01-01T13:57:10.956420+00:00",
+      "corridor": "MXN",
+      "note": "Optional sixth corridor; disabled",
+      "pair": "usdt_mxn",
+      "status": "disabled",
+      "venue": "bitso"
+    }
+  ],
+  "checked_out_git_sha": "cc90e48c7ebb33372bde8c4c52c47286a0c22db6",
+  "code_sha256": "10416d92a168e3ca6c5284eb1c1435c5e9784588eaf93ba9a10b200c0198c401",
+  "config_archive_sha256": "60e27614da6b5decf84d16560bfb4759ea4774b58d5b84db6f94266dacabc90a",
+  "config_sha256": "07eea324689d1d89dd2cfa887bc841b279bb73b0507c93610da0de26756c0204",
+  "coverage": {
+    "disabled_sources": [
+      "binance:USDTTRY",
+      "binance:USDTBRL",
+      "binance:USDTIDR",
+      "mercadobitcoin:USDT-BRL",
+      "bitso:usdt_brl",
+      "bitso:usdt_mxn"
+    ],
+    "expected_sources": 5,
+    "failed_sources": [],
+    "missing_corridors": [],
+    "observed_corridors": [
+      "BRL",
+      "IDR",
+      "THB",
+      "TRY",
+      "ZAR"
+    ],
+    "required_corridors": [
+      "BRL",
+      "IDR",
+      "THB",
+      "TRY",
+      "ZAR"
+    ],
+    "scope": "configured active native markets only; not historical Binance coverage",
+    "status": "complete",
+    "successful_sources": 5
+  },
+  "created_utc": "2027-01-01T13:57:10.961856+00:00",
+  "date": "2027-01-01",
+  "github_run_attempt": "1",
+  "github_run_id": "53148200229",
+  "github_sha": "cc90e48c7ebb33372bde8c4c52c47286a0c22db6",
+  "historical_backfill": false,
+  "outputs": {
+    "execution_curves.csv": "c51e13635e6ff9eac597eb150d12df978081f6c33d848d1019c3f698406fb1f8",
+    "threshold_depth.csv": "0b5304f20cf5ffdd0a6a3c48e60f39c0ad70dbf19926e0223dca662a422b96fe"
+  },
+  "schema_version": 2,
+  "snapshot_id": "20270101T135707628052Z_1617cde2",
+  "source_type": "native_l2"
+}
